@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Old Ned Foods</title>
+<meta name="description" content="Chef Carter Robinson, Red Seal chef in Little Lepreau, New Brunswick. Weekend getaway dining and special occasion meals.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Figtree:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#0f3326;--violet:#174a35;--lilac:#b7ccb9;--spore:#e0b43a;--red:#a3232c;--paper:#f7f6ef;--plaid-x:repeating-linear-gradient(90deg,transparent 0 46px,#0006 46px 70px,transparent 70px 84px,#a3232c99 84px 87px,transparent 87px 104px,#0006 104px 128px,transparent 128px 150px,#e0b43a80 150px 152px,transparent 152px 160px);--plaid-y:repeating-linear-gradient(0deg,transparent 0 46px,#0006 46px 70px,transparent 70px 84px,#a3232c99 84px 87px,transparent 87px 104px,#0006 104px 128px,transparent 128px 150px,#e0b43a80 150px 152px,transparent 152px 160px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:400 1.05rem/1.65 Figtree,system-ui,sans-serif;background:var(--paper);color:var(--night)}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.1}
+h1{font-size:clamp(2.8rem,8vw,6.5rem)}
+h2{font-size:clamp(2rem,4vw,3.2rem);margin-bottom:1.5rem}
+h3{font-size:1.6rem}
+a{color:inherit}
+header{position:absolute;inset:0 0 auto;z-index:2;display:flex;flex-wrap:wrap;gap:1.5rem;align-items:center;padding:1.5rem 6vw;color:var(--paper)}
+header b{margin-right:auto;font:600 1.4rem Fraunces,serif}
+header a{text-decoration:none}
+button{font:inherit;cursor:pointer}
+#lang{background:none;border:1px solid var(--lilac);color:inherit;border-radius:2px;padding:.2rem .9rem}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:8rem 6vw 10vh;background:var(--night);color:var(--paper);overflow:hidden}
+canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero div{position:relative;max-width:56rem}
+.hero p{font-size:1.25rem;max-width:34rem;margin:1.5rem 0 2rem;color:var(--lilac)}
+.btn{display:inline-block;background:var(--spore);color:var(--night);border:0;border-radius:2px;padding:.85rem 1.7rem;font-weight:700;text-decoration:none}
+section{padding:6rem 6vw}
+.intro{max-width:60rem;font-size:1.3rem}
+.service{display:grid;grid-template-columns:1fr 1.4fr;gap:2rem;padding:2.5rem 0;border-top:1px solid var(--lilac)}
+.steps{background:var(--violet);color:var(--paper)}
+ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:3rem;padding-left:1.2rem}
+li::marker{color:var(--spore);font-weight:700}
+.about{display:grid;grid-template-columns:1fr 1.3fr;gap:4rem;align-items:center}
+/* Replace with your photo: background:url(photo.jpg) center/cover */
+.photo{aspect-ratio:4/5;border:8px solid var(--night);background:var(--plaid-x),var(--plaid-y),var(--violet)}
+.contact{background:var(--night);color:var(--paper)}
+form{display:grid;gap:1rem;max-width:34rem}
+input,textarea{width:100%;font:inherit;padding:.7rem;border-radius:.5rem;border:0;margin-top:.3rem}
+footer{padding:2rem 6vw;font-size:.9rem}
+:focus-visible{outline:3px solid var(--spore);outline-offset:3px}
+@media(max-width:750px){.service,.about{grid-template-columns:1fr}header b{width:100%}}
+.band{height:3rem;background:var(--plaid-x),var(--plaid-y),var(--violet)}
+h2::after{content:"";display:block;width:4rem;height:4px;margin-top:.8rem;background:var(--red)}
+.crest{width:100%;max-width:24rem;justify-self:center;background:#fff;padding:1.5rem;border:8px solid var(--night)}
+</style>
+</head>
+<body>
+<header>
+ <b>Old Ned Foods</b>
+ <a href="#services" data-fr="Services">Offerings</a><a href="#about" data-fr="Le chef">Chef</a><a href="#contact" data-fr="Contact">Contact</a>
+ <button id="lang" type="button">Français</button>
+</header>
+<main>
+<div class="hero">
+ <canvas aria-hidden="true"></canvas>
+ <div>
+  <h1 data-fr="Un chef pour votre escapade">A chef for your weekend away</h1><p data-fr="Une cuisine de saison, axée sur la santé, par le chef Sceau rouge Carter Robinson, de Little Lepreau, au Nouveau-Brunswick.">Seasonal, health-forward cooking by Red Seal chef Carter Robinson, from Little Lepreau, New Brunswick.</p><a class="btn" href="#contact" data-fr="Demander une date">Ask about a date</a>
+ </div>
+</div>
+<div class="band" role="presentation"></div>
+<section class="intro">
+ <h2 data-fr="La bonne chère, en sa saison">Good food, in its season</h2><p data-fr="Les repas s’articulent autour des protéines et des produits de saison, dans l’optique de vivre longtemps et en santé.">Meals are built around the protein and produce that are in season, with long, healthy living in mind.</p>
+</section>
+<section id="services">
+ <article class="service"><h3 data-fr="Escapades de fin de semaine pour couples">Weekend getaways for couples</h3><p data-fr="Un chef à service complet pour votre fin de semaine, afin que vous profitiez pleinement de votre temps à deux.">A full-service chef for your weekend, so your time together stays yours.</p></article>
+ <article class="service"><h3 data-fr="Traiteur pour grandes occasions">Special occasion catering</h3><p data-fr="Des menus conçus selon votre célébration et la période de l’année.">Menus planned around your celebration and the time of year.</p></article>
+ <article class="service"><h3 data-fr="La crème brûlée signature">The signature crème brûlée</h3><p data-fr="La recette secrète de Carter. Le secret reste en cuisine.">Carter’s secret recipe. The secret stays in the kitchen.</p></article>
+</section>
+<section class="steps">
+ <h2 data-fr="Comment ça se passe">How we work together</h2>
+ <ol>
+  <li data-fr="Indiquez la date, le lieu, le nombre de convives et toute allergie.">Tell us your date, place, party size and any allergies.</li><li data-fr="Recevez un menu de saison et un prix.">Receive a seasonal menu and price.</li><li data-fr="Carter cuisine et sert. Vous savourez.">Carter cooks and serves. You enjoy.</li>
+ </ol>
+</section>
+<section id="about" class="about">
+ <img class="crest" src="robinson-crest.png" alt="Robinson crest: a green shield with a gold chevron and three deer">
+ <div>
+  <h2 data-fr="Le chef Carter Robinson">Chef Carter Robinson</h2><p data-fr="Chef certifié Sceau rouge, Carter est le propriétaire d’Old Ned Foods. Il a été sous-chef au réputé hôtel Algonquin et a cuisiné pour des événements spéciaux à l’île Ministers.">Carter is a Red Seal chef and the owner of Old Ned Foods. He was a sous chef at the renowned Algonquin hotel and has cooked for special occasion catering on Ministers Island.</p>
+ </div>
+</section>
+<section id="contact" class="contact">
+ <h2 data-fr="Écrivez-nous">Get in touch</h2>
+ <form name="contact" method="POST" data-netlify="true">
+  <input type="hidden" name="form-name" value="contact">
+  <label><span data-fr="Nom">Name</span><input name="name" autocomplete="name" required></label>
+  <label><span data-fr="Courriel">Email</span><input type="email" name="email" autocomplete="email" required></label>
+  <label><span data-fr="Message">Message</span><textarea name="message" rows="4" required></textarea></label>
+  <small data-fr="Ces renseignements servent uniquement à vous répondre. Le formulaire est traité par Netlify.">We use these details only to reply to you. The form is processed by Netlify.</small>
+  <button class="btn" data-fr="Envoyer le message">Send message</button>
+ </form>
+</section>
+</main>
+<footer>© <span id="year"></span> Old Ned Foods, Little Lepreau, NB</footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+
+const items=[...document.querySelectorAll('[data-fr]')];
+items.forEach(e=>e.dataset.en=e.textContent);
+const btn=document.getElementById('lang');
+btn.onclick=()=>{
+ const lang=document.documentElement.lang==='en'?'fr':'en';
+ document.documentElement.lang=lang;
+ items.forEach(e=>e.textContent=e.dataset[lang]);
+ btn.textContent=lang==='en'?'Français':'English';
+};
+
+const c=document.querySelector('canvas'),x=c.getContext('2d');
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let w,h,pts,mouse={x:-999,y:-999};
+const G=48;
+function size(){
+ w=c.width=c.offsetWidth;h=c.height=c.offsetHeight;
+ pts=Array.from({length:Math.min(70,w/18|0)},()=>({x:Math.random()*w,y:Math.random()*h,dx:Math.random()*.3-.15,dy:Math.random()*.3-.15}));
+}
+const snap=p=>({x:Math.round(p.x/G)*G,y:Math.round(p.y/G)*G});
+function line(a,b,max,color){
+ const d=Math.hypot(a.x-b.x,a.y-b.y);
+ if(d>max)return;
+ x.globalAlpha=(1-d/max)*.8;x.strokeStyle=color;
+ x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,a.y);x.lineTo(b.x,b.y);x.stroke();
+}
+function draw(){
+ x.clearRect(0,0,w,h);
+ pts.forEach(p=>{if(!still){p.x+=p.dx;p.y+=p.dy;if(p.x<0||p.x>w)p.dx*=-1;if(p.y<0||p.y>h)p.dy*=-1;}});
+ const s=pts.map(snap),m=snap(mouse);
+ s.forEach((p,i)=>{
+  for(let j=i+1;j<s.length;j++)line(p,s[j],120,'#5f8f6f');
+  line(p,m,190,'#e0b43a');
+  x.globalAlpha=1;x.fillStyle='#b7ccb9';x.fillRect(p.x-2,p.y-2,5,5);
+ });
+ if(!still)requestAnimationFrame(draw);
+}
+c.parentElement.onpointermove=e=>{const r=c.getBoundingClientRect();mouse={x:e.clientX-r.left,y:e.clientY-r.top};};
+addEventListener('resize',()=>{size();if(still)draw();});
+size();draw();
+</script>
+</body>
+</html>
